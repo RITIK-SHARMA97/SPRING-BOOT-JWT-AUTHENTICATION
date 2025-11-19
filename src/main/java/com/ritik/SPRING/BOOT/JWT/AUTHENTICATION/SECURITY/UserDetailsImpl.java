@@ -12,7 +12,7 @@ import java.util.Collection;
 import java.util.List;
 
 @RequiredArgsConstructor
-@AllArgsConstructor
+
 @Getter
 
 public class UserDetailsImpl implements UserDetails {

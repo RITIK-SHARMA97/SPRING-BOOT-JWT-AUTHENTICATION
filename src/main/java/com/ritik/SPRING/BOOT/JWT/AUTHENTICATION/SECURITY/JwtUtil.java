@@ -52,7 +52,7 @@ public class JwtUtil{
     }
 
     private Claims parseClaims(String token){
-        return Jwts.parserBuilder()
+        return Jwts.parser()
                 .setSigningKey(key)
                 .build()
                 .parseClaimsJws(token)
